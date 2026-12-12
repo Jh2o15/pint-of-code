@@ -1,6 +1,6 @@
 # 🍺 pint-of-code
 
-My daily practice log on the road to ML research engineering: algorithms (NeetCode 150) and ML built from scratch.
+My daily practice log on the road to ML research engineering: algorithms (LeetCode problems, following the NeetCode 150 list) and ML built from scratch.
 Two tracks: **`dsa-ale/`** for algorithms and **`porter-ml/`** for ML from scratch, each with one folder per week and one file per problem. Each file starts with the idea, its time and memory complexity, and an **error log**: the mistakes I made on the way, so I don't make them twice.
 
 *Notes and docstrings are in English. Code is in Python.*
@@ -8,7 +8,7 @@ Two tracks: **`dsa-ale/`** for algorithms and **`porter-ml/`** for ML from scrat
 ## Progress
 | Track | Done |
 | --- | --- |
-| Algorithms (NeetCode 150) | 6 |
+| Algorithms (LeetCode · NeetCode 150 list) | 6 |
 | ML from scratch | 1 |
 
 ## Index by topic
