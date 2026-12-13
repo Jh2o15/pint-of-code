@@ -8,8 +8,8 @@ Two tracks: **`dsa-ale/`** for algorithms and **`porter-ml/`** for ML from scrat
 ## Progress
 | Track | Done |
 | --- | --- |
-| Algorithms (LeetCode · NeetCode 150 list) | 6 |
-| ML from scratch | 1 |
+| Algorithms (LeetCode · NeetCode 150 list) | 7 |
+| ML from scratch | 2 |
 
 ## Index by topic
 ### Arrays & hashing
@@ -26,10 +26,16 @@ Two tracks: **`dsa-ale/`** for algorithms and **`porter-ml/`** for ML from scrat
 | 125 | Valid Palindrome | filter + mirror; then two pointers | O(n) · O(1) | [v1](dsa-ale/week-02/day-2026-12-11_lc125_valid_palindrome.py) · [two pointers](dsa-ale/week-02/day-2026-12-12_lc125_valid_palindrome_two_pointers.py) |
 | 167 | Two Sum II | move by comparing the sum | O(n) · O(1) | [week 2](dsa-ale/week-02/day-2026-12-12_lc167_two_sum_ii.py) |
 
+### Stack
+| # | Problem | Idea | Time · Memory | File |
+| --- | --- | --- | --- | --- |
+| 20 | Valid Parentheses | push openers, pop and match on closers | O(n) · O(n) | [week 2](dsa-ale/week-02/day-2026-12-13_lc020_valid_parentheses.py) |
+
 ### ML from scratch
 | Topic | What I checked | File |
 | --- | --- | --- |
 | Autograd | dy/dw of a tanh neuron: PyTorch vs. by hand | [week 2](porter-ml/week-02/day-2026-12-12_autograd_tanh_check.py) |
+| MLP | 2→4→1 nn.Module trained with SGD (loss 1.37 → 0.01 in 500 steps) | [week 2](porter-ml/week-02/day-2026-12-12_mlp_nn_module.py) |
 
 ## Review cards
 - [Week 2](cards/cards-week-02.md)
