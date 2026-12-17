@@ -8,7 +8,7 @@ Two tracks: **`dsa-ale/`** for algorithms and **`porter-ml/`** for ML from scrat
 ## Progress
 | Track | Done |
 | --- | --- |
-| Algorithms (LeetCode · NeetCode 150 list) | 8 |
+| Algorithms (LeetCode · NeetCode 150 list) | 9 |
 | ML from scratch | 2 |
 
 ## Index by topic
@@ -31,6 +31,7 @@ Two tracks: **`dsa-ale/`** for algorithms and **`porter-ml/`** for ML from scrat
 | --- | --- | --- | --- | --- |
 | 20 | Valid Parentheses | push openers, pop and match on closers | O(n) · O(n) | [week 2](dsa-ale/week-02/day-2026-12-13_lc020_valid_parentheses.py) |
 | 155 | Min Stack | second stack with the minimum at each level | O(1) per op · O(n) | [week 3](dsa-ale/week-03/day-2026-12-16_lc155_min_stack.py) |
+| 150 | Evaluate Reverse Polish Notation | push numbers; operator pops b, a and pushes a op b | O(n) · O(n) | [week 3](dsa-ale/week-03/day-2026-12-17_lc150_evaluate_reverse_polish_notation.py) |
 
 ### ML from scratch
 | Topic | What I checked | File |
